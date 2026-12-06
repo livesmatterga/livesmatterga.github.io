@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://livesmatterga.github.io/sitemap.xml
