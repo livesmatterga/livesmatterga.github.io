@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Members | Lives Matter Global Alliance</title>
+<meta name="description" content="Member political parties, presidents and member organizations of the Lives Matter Global Alliance (LMGA).">
+<link rel="canonical" href="https://livesmatterga.github.io/members.html">
+
+<!-- ===== FAVICON ===== -->
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0a63">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Libre+Franklin:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ---------- NAVBAR ---------- */
+  .nav{position:fixed;inset:0 0 auto 0;height:46px;background:var(--navy-deep);color:#fff;z-index:50;
+       display:flex;align-items:center;justify-content:space-between;padding:0 clamp(12px,2vw,24px)}
+  .nav-logo{height:32px;width:auto;cursor:pointer;background:none;border:0;padding:0;display:flex;align-items:center}
+  .nav-logo img{height:30px;width:auto}
+  .nav-links{display:flex;align-items:center;gap:clamp(20px,4vw,56px);font-family:var(--font-button);font-size:15px}
+  .nav-links button{background:none;border:0;color:#fff;font:inherit;padding:6px 0}
+  .nav-links .dim{color:#9c9cc9}
+  .nav-links button:hover{text-decoration:underline}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--navy-foot);color:#fff;padding:clamp(36px,5vw,56px) clamp(20px,4vw,48px) 28px}
+  .f-brand{display:flex;align-items:center;gap:18px;background:none;border:0;color:#fff;text-align:left;padding:0}
+  .f-brand img{width:clamp(70px,9vw,100px);height:auto}
+  .f-brand span{font-family:var(--font-seasons);font-weight:500;font-size:clamp(28px,4vw,40px);line-height:1.05}
+  .f-links{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(28px,5vw,48px);font-size:17px}
+  .f-links button{display:block;background:none;border:0;color:#fff;font:inherit;text-align:left;padding:0;margin-bottom:12px}
+  .f-links a{display:block;color:#fff;margin-bottom:12px;text-decoration:underline;text-underline-offset:3px}
+  .f-links a:hover{opacity:.8}
+  .f-links .u{text-decoration:underline;text-underline-offset:3px}
+  .f-links button:hover{opacity:.8}
+  .social{display:flex;gap:10px;margin-top:clamp(28px,5vw,48px)}
+  .social button{width:30px;height:30px;border-radius:50%;border:1px solid #fff;background:none;color:#fff;
+                 display:flex;align-items:center;justify-content:center;padding:0;transition:background .2s,color .2s}
+  .social button:hover{background:#fff;color:var(--navy-foot)}
+  .social a{width:30px;height:30px;border-radius:50%;border:1px solid #fff;color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+  .social a:hover{background:#fff;color:var(--navy-foot)}
+  .social svg{width:16px;height:16px}
+  .copy{margin-top:16px;font-size:12px;display:flex;align-items:center;gap:6px}
+
+  /* ---------- "UNDER DEVELOPMENT" POPUP ---------- */
+  .modal{position:fixed;inset:0;background:rgba(10,8,50,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+  .modal.open{display:flex;animation:fade .18s ease-out}
+  .modal-card{background:#fff;color:var(--ink);border-radius:18px;padding:30px 28px 24px;max-width:380px;width:100%;text-align:center;
+              box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid var(--card-edge)}
+  .modal-card h3{font-family:var(--font-seasons);font-weight:600;font-size:28px;color:var(--navy);margin-bottom:10px}
+  .modal-card p{font-size:15px;margin-bottom:22px}
+  .modal-card button{min-width:120px;padding:10px 28px;border-radius:999px;border:0;background:var(--navy);color:#fff;
+                     font-family:var(--font-button);font-size:15px}
+  .modal-card button:hover{background:#2b3c93}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+
+    :root{
+    --font-body:'Libre Franklin',Arial,sans-serif;
+    --font-head:'Libre Caslon Text',Georgia,serif;
+    --font-button:'Lora',Georgia,serif;
+    --navy:#14106b;
+    --navy-deep:#0f0a63;
+    --navy-foot:#1d2a68;
+    --member:#0F0A63;
+    --page:#f7f7fe;
+    --mapbg:#eef1f7;
+    --edge:#2f2d80;
+    --soft:#e9e8fb;
+    --link:#176a9b;
+    --green:#0b7a12;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--font-body);color:var(--navy);background:var(--page);line-height:1.5;letter-spacing:.015em;-webkit-text-size-adjust:100%}
+  img{max-width:100%;display:block}
+  button{font:inherit;cursor:pointer;letter-spacing:inherit}
+  a{color:inherit}
+  :focus-visible{outline:3px solid #8b5cf6;outline-offset:3px}
+
+  /* ---------- page ---------- */
+  .mp{max-width:1180px;margin:0 auto;padding:calc(46px + clamp(28px,5vw,56px)) clamp(16px,4vw,48px) clamp(50px,8vw,90px)}
+  .mp h1{font-family:var(--font-head);font-weight:400;font-size:clamp(26px,3.4vw,38px);letter-spacing:.03em;margin-bottom:clamp(18px,2.5vw,28px)}
+
+  /* ---------- map ---------- */
+  .mapbox{position:relative;background:var(--mapbg);border-radius:16px;overflow:hidden}
+  #map{padding:clamp(8px,2vw,20px) clamp(6px,1.5vw,16px) clamp(6px,1.5vw,16px);min-height:120px}
+  #map svg{display:block;width:100%;height:auto;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+  #map svg.dragging{cursor:grabbing}
+  .maploading,.maperr{padding:60px 20px;text-align:center;font-size:15px}
+  .zoom{position:absolute;top:clamp(10px,2vw,22px);right:clamp(10px,2.2vw,26px);display:flex;gap:12px;z-index:30}
+  .zoom button{width:40px;height:40px;border-radius:50%;border:1px solid var(--navy);background:#fff;color:var(--navy);
+               display:flex;align-items:center;justify-content:center;padding:0;transition:background .15s}
+  .zoom button:hover:not(:disabled){background:var(--soft)}
+  .zoom button:disabled{opacity:.35;cursor:default}
+  .zoom svg{width:16px;height:16px}
+
+  /* countries with member parties */
+  #map .member{fill:var(--member);stroke:var(--mapbg);stroke-width:1.6px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+  #map .member.hover{fill:#2a23a6}
+  #map .hit{fill:transparent;stroke:transparent;stroke-width:12px;vector-effect:non-scaling-stroke;pointer-events:all;cursor:pointer}
+
+  #map .dot{fill:var(--member);stroke:var(--mapbg);stroke-width:1.5px}
+  .tip{position:fixed;z-index:80;pointer-events:none;background:#fff;color:var(--navy);border:1px solid var(--navy);border-radius:8px;
+       padding:6px 11px;font-size:14px;font-weight:500;box-shadow:0 6px 18px rgba(15,10,99,.22);white-space:nowrap}
+  .pcard{position:absolute;z-index:40;width:min(290px,calc(100% - 16px));background:#fff;border:1px solid var(--navy);border-radius:12px;
+         padding:14px 16px 14px;box-shadow:0 10px 28px rgba(15,10,99,.25)}
+  .pcard h3{font-family:var(--font-head);font-weight:400;font-size:19px;margin:0 28px 10px 0}
+  .pcard .x{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;border:1px solid var(--navy);background:#fff;color:var(--navy);
+            display:flex;align-items:center;justify-content:center;padding:0;font-size:16px;line-height:1}
+  .pcard .x:hover{background:var(--soft)}
+  .pcard .entry{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #dcdcf0}
+  .pcard .entry:first-of-type{border-top:0}
+  .pcard .entry img{width:44px;height:44px;object-fit:contain;flex:none;border-radius:6px;background:#fff}
+  .pcard .entry a,.pcard .entry span{font-size:15px}
+
+  .disclaimer{font-size:12.5px;line-height:1.55;color:#4d4b8a;margin:14px 4px clamp(28px,5vw,48px)}
+
+  /* ---------- drawers ---------- */
+  .drawer{margin-bottom:14px}
+  .dh{width:100%;display:flex;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--edge);border-radius:12px;
+      padding:clamp(14px,2vw,20px) clamp(18px,3vw,48px);color:var(--navy);font-size:clamp(17px,2vw,20px);text-align:left}
+  .dh:hover{background:#fbfbff}
+  .dh svg{width:20px;height:20px;flex:none;transition:transform .2s}
+  .dh[aria-expanded="true"] svg{transform:rotate(180deg)}
+  .dp{padding-top:12px}
+  .dp[hidden]{display:none}
+  .empty{font-style:italic;font-size:15.5px;padding:4px 2px 6px}
+
+  /* ---------- tables ---------- */
+  .sl-view{overflow:hidden;transition:height .25s ease}
+  .sl-track{display:flex;align-items:flex-start;transition:transform .4s ease}
+  .sl-slide{flex:0 0 100%;min-width:0}
+  .tbl-wrap{border:1px solid var(--edge);border-radius:12px;overflow:hidden;background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:clamp(14px,1.5vw,16.5px)}
+  th,td{padding:clamp(10px,1.6vw,17px) clamp(8px,1.4vw,18px);text-align:left;vertical-align:middle;border-top:1px solid #8f8fc6}
+  thead th{font-weight:700;border-top:0;border-bottom:1.5px solid var(--navy);line-height:1.2}
+  tbody tr:first-child td{border-top:0}
+  th.n,td.n{width:clamp(48px,8vw,76px);text-align:center;border-right:1px solid #8f8fc6}
+  th.c,td.c{text-align:center;width:30%;border-left:1px solid #8f8fc6}
+  .t2 th.n+th,.t2 td.n+td{width:auto}
+  .t2 td.n:nth-of-type(3),.t2 th.n:nth-of-type(3){border-left:1px solid #8f8fc6}
+
+  /* links in tables (blue; underline on hover) */
+  .plink{color:var(--link);text-decoration:none}
+  .plink:hover,.plink:focus-visible{text-decoration:underline}
+  .plink.green{color:var(--green)}
+  .nolink{color:var(--link)}
+  .nolink.green{color:var(--green)}
+  .home{color:var(--navy)}
+  .dash{color:var(--navy)}
+
+  /* ---------- pager row ---------- */
+  .ctrl{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:clamp(14px,3vw,34px);margin:18px 0 6px}
+  .pager{display:flex;align-items:center;gap:12px;font-size:15.5px}
+  .rb{width:42px;height:42px;border-radius:50%;border:1px solid var(--navy);background:#fff;color:var(--navy);
+      display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 2px 5px rgba(15,10,99,.25);transition:background .15s}
+  .rb:hover:not(:disabled){background:var(--soft)}
+  .rb:disabled{opacity:.35;cursor:default;box-shadow:none}
+  .rb svg{width:18px;height:18px}
+  .legend{display:flex;align-items:center;gap:10px;font-size:15.5px}
+  .legend i{width:16px;height:16px;border-radius:50%;background:var(--green);display:block}
+
+  /* continent dropdown */
+  .dd{position:relative}
+  .dd-btn{display:flex;align-items:center;gap:10px;min-width:150px;justify-content:center;background:#fff;border:1px solid var(--navy);border-radius:10px;
+          padding:10px 18px;color:var(--navy);font-size:15.5px;box-shadow:0 2px 5px rgba(15,10,99,.25)}
+  .dd-btn:hover,.dd-btn[aria-expanded="true"]{background:var(--soft)}
+  .dd-btn svg{width:14px;height:14px;transition:transform .2s}
+  .dd-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+  .dd-list{position:absolute;top:calc(100% + 6px);left:0;min-width:100%;z-index:30;list-style:none;background:#fff;border:1px solid var(--navy);border-radius:10px;
+           overflow:hidden;box-shadow:0 8px 20px rgba(15,10,99,.22)}
+  .dd-list[hidden]{display:none}
+  .dd-list li{padding:10px 16px;font-size:14.5px;text-align:center;cursor:pointer;border-top:1px solid #b9b9df;white-space:nowrap}
+  .dd-list li:first-child{border-top:0}
+  .dd-list li:hover,.dd-list li[aria-selected="true"]{background:var(--soft)}
+
+  @media (max-width:640px){
+    .zoom button{width:34px;height:34px}
+    .rb{width:38px;height:38px}
+    th.c,td.c{width:34%}
+  }
+
+  /* nav links on this page are real links */
+  .nav-links a{color:#fff;text-decoration:none;padding:6px 0}
+  .nav-links a:hover{text-decoration:underline}
+  .nav-links a.current{text-decoration:underline;text-underline-offset:6px}
+  a.f-brand{display:flex;align-items:center;gap:18px;color:#fff;text-decoration:none}
+  .f-links a[style]{display:block}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="nav">
+  <a class="nav-logo" href="index.html" aria-label="Home"><img src="images/logo.png" alt="LMGA logo"></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="members.html" class="current" aria-current="page">Members</a>
+  </nav>
+</header>
+
+<main class="mp">
+  <h1>Member Political Parties Map</h1>
+
+  <!-- ===== MAP ===== -->
+  <div class="mapbox" id="mapbox">
+    <div class="zoom">
+      <button type="button" id="zout" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+      <button type="button" id="zin" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+    </div>
+    <div id="map" role="group" aria-label="World map of member countries"></div>
+    <div class="pcard" id="pcard" hidden></div>
+  </div>
+  <div class="tip" id="tip" hidden></div>
+
+  <p class="disclaimer">Depictions of borders, coastlines, territories, and geographic names on this map are approximate and do not constitute an official survey, legal determination, or endorsement of any state’s sovereignty or territorial claim. Different jurisdictions and international bodies recognize conflicting boundaries and designations.</p>
+
+  <!-- ===== DRAWERS ===== -->
+  <section class="drawer">
+    <button class="dh" type="button" aria-expanded="false" aria-controls="parties-body"><span>Member political parties</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <div class="dp" id="parties-body" hidden></div>
+  </section>
+  <section class="drawer">
+    <button class="dh" type="button" aria-expanded="false" aria-controls="pres-body"><span>Presidents</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <div class="dp" id="pres-body" hidden></div>
+  </section>
+  <section class="drawer">
+    <button class="dh" type="button" aria-expanded="false" aria-controls="orgs-body"><span>Member Organizations</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <div class="dp" id="orgs-body" hidden></div>
+  </section>
+  <noscript><p class="empty">Please turn on JavaScript to see the map and member lists.</p></noscript>
+</main>
+
+<footer>
+  <a class="f-brand" href="index.html" aria-label="Back to home page">
+    <img src="images/logo.png" alt="">
+    <span>Lives Matter Global Alliance</span>
+  </a>
+
+  <div class="f-links">
+    <div>
+      <a class="u" href="index.html">Home</a>
+      <a href="members.html" style="text-decoration:none">Members</a>
+      <a class="u" href="index.html#join">Join us</a>
+    </div>
+    <div>
+      <button data-popup>Constitution</button>
+      <button data-popup>Bylaws</button>
+      <a class="u" href="https://www.papermark.com/view/cmx1tey0q0004lb08b6aovb0o" target="_blank" rel="noopener noreferrer">Code of Conduct</a>
+    </div>
+    <div>
+      <a class="u" href="https://www.papermark.com/view/cmx6ayetp000rjh086smrrjn6" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+      <a class="u" href="mailto:livesmatterga.contact@gmail.com">Contact us (Email)</a>
+    </div>
+  </div>
+
+  <div class="social">
+    <a href="https://www.instagram.com/livesmatter.global?utm_source=ig_web_button_share_sheet&amp;cnvx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+    </a>
+    <a href="mailto:livesmatterga.contact@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>
+      </svg>
+    </a>
+  </div>
+  <div class="copy"><span aria-hidden="true">©</span> 2026 Lives Matter Global Alliance</div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <div class="modal-card">
+    <h3 id="modal-title">Coming soon</h3>
+    <p>This page is under development.</p>
+    <button id="modal-ok" type="button">OK</button>
+  </div>
+</div>
+
+
+
+<!--
+  =====================================================================
+   MEMBER DATA  -  THIS IS THE ONLY PART YOU EDIT TO UPDATE THE PAGE
+   Copy one line, paste it below the last one, and change the text.
+   Keep the commas and the quotes exactly as they are.
+  =====================================================================
+-->
+<script>
+  /* ---- MEMBER POLITICAL PARTIES ----
+     country : the country name in English (e.g. 'India', 'Albania', 'United States of America')
+               a 3-letter code such as 'IND' also works
+     name    : party name         url : party website
+     logo    : picture file, e.g. 'images/parties/albania.png'  (optional)
+     A country with several parties: add one line for each party.
+     Example (remove the // to use it):
+       { country: 'Albania', name: 'Party name', url: 'https://example.org', logo: 'images/parties/albania.png' },
+  */
+  window.MEMBER_PARTIES = [
+
+  ];
+
+  /* ---- PRESIDENTS (in order of succession; the current president has current: true) ---- */
+  window.PRESIDENTS = [
+    { name: 'Alice Austen', country: 'India', url: 'https://www.instagram.com/misss.alice._?cnvx=N3lzNXZsMjFmbXJn', current: true }
+  ];
+
+  /* ---- MEMBER ORGANIZATIONS ----
+     Example:  { name: 'Organization name', url: 'https://example.org' },  */
+  window.MEMBER_ORGANIZATIONS = [
+
+  ];
+
+  /* ---- Settings ---- */
+  window.TOOLTIP_ALL_COUNTRIES = false;   /* true = the hover note shows for every country, not only member countries */
+  window.CONTINENT_OVERRIDES = {          /* country code : continent (changes which continent a country is listed under) */
+    ARM: 'Europe', AZE: 'Europe', MDV: 'Asia', SYC: 'Africa', MUS: 'Africa'
+  };
+  window.COUNTRY_ALIASES = {              /* other spellings you may type */
+    'usa': 'USA', 'united states': 'USA', 'uk': 'GBR', 'great britain': 'GBR', 'uae': 'ARE', 'czech republic': 'CZE',
+    'ivory coast': 'CIV', 'burma': 'MMR', 'swaziland': 'SWZ', 'east timor': 'TLS', 'south korea': 'KOR', 'north korea': 'PRK'
+  };
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  var CONTINENTS = ['Europe','Asia','North America','South America','Oceania','Africa'];
+  var PARTIES_PER_SLIDE = 5, ORGS_PER_SLIDE = 5, PRESIDENTS_PER_SLIDE = 10;
+  var MAX_ZOOM = 150;
+
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  function el(tag, cls, text){
+    var e = document.createElement(tag);
+    if(cls) e.className = cls;
+    if(text != null) e.textContent = text;
+    return e;
+  }
+  function norm(s){ return String(s == null ? '' : s).trim().toLowerCase(); }
+  function link(text, url, cls){
+    if(url){
+      var a = el('a', cls, text);
+      a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      return a;
+    }
+    return el('span', (cls || '') + ' nolink', text);
+  }
+  var CHEV_DOWN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  var CHEV_LEFT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>';
+  var CHEV_RIGHT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+
+  /* =====================================================
+     SLIDER (table pages that slide sideways)
+     ===================================================== */
+  function buildSlider(host, slideNodes){
+    host.innerHTML = '';
+    var view = el('div', 'sl-view'), track = el('div', 'sl-track');
+    slideNodes.forEach(function(node){
+      var s = el('div', 'sl-slide'); s.appendChild(node); track.appendChild(s);
+    });
+    view.appendChild(track); host.appendChild(view);
+    var index = 0;
+    function fit(){
+      var cur = track.children[index];
+      if(cur) view.style.height = cur.offsetHeight + 'px';
+    }
+    view.refit = fit;
+    function go(n){
+      index = Math.max(0, Math.min(slideNodes.length - 1, n));
+      track.style.transform = 'translateX(-' + (index * 100) + '%)';
+      Array.prototype.forEach.call(track.children, function(c, k){ c.setAttribute('aria-hidden', k !== index ? 'true' : 'false'); });
+      fit();
+    }
+    go(0);
+    return { go: go, count: slideNodes.length, get index(){ return index; }, fit: fit };
+  }
+
+  function makePager(slider){
+    var wrap = el('div', 'pager');
+    var prev = el('button', 'rb'); prev.type = 'button'; prev.innerHTML = CHEV_LEFT; prev.setAttribute('aria-label', 'Previous slide');
+    var next = el('button', 'rb'); next.type = 'button'; next.innerHTML = CHEV_RIGHT; next.setAttribute('aria-label', 'Next slide');
+    var label = el('span', null, '');
+    function update(){
+      label.textContent = (slider.count ? (slider.index + 1) : 0) + '/' + slider.count + ' slides';
+      prev.disabled = slider.index <= 0;
+      next.disabled = slider.index >= slider.count - 1;
+    }
+    prev.addEventListener('click', function(){ slider.go(slider.index - 1); update(); });
+    next.addEventListener('click', function(){ slider.go(slider.index + 1); update(); });
+    wrap.appendChild(prev); wrap.appendChild(label); wrap.appendChild(next);
+    update();
+    return wrap;
+  }
+
+  function refitAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('.sl-view'), function(v){ if(v.refit) v.refit(); });
+  }
+  window.addEventListener('resize', function(){ refitAll(); if(window.__applyVB) window.__applyVB(); });
+
+  function chunk(arr, n){
+    var out = [];
+    for(var i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n));
+    return out;
+  }
+
+  /* =====================================================
+     MEMBER ORGANIZATIONS
+     ===================================================== */
+  function renderOrganizations(){
+    var host = $('#orgs-body');
+    host.innerHTML = '';
+    var list = (window.MEMBER_ORGANIZATIONS || []).slice();
+    if(!list.length){
+      host.appendChild(el('p', 'empty', 'Currently there are no member organisations'));
+      return;
+    }
+    var pages = chunk(list, ORGS_PER_SLIDE);
+    var nodes = pages.map(function(rows, p){
+      var wrap = el('div', 'tbl-wrap'), t = el('table');
+      t.innerHTML = '<thead><tr><th class="n">Sr no.</th><th>Organizations</th></tr></thead>';
+      var tb = el('tbody');
+      rows.forEach(function(o, i){
+        var tr = el('tr');
+        tr.appendChild(el('td', 'n', String(p * ORGS_PER_SLIDE + i + 1)));
+        var td = el('td'); td.appendChild(link(o.name, o.url, 'plink')); tr.appendChild(td);
+        tb.appendChild(tr);
+      });
+      t.appendChild(tb); wrap.appendChild(t); return wrap;
+    });
+    var holder = el('div'); host.appendChild(holder);
+    var slider = buildSlider(holder, nodes);
+    var ctrl = el('div', 'ctrl'); ctrl.appendChild(makePager(slider)); host.appendChild(ctrl);
+  }
+
+  /* =====================================================
+     PRESIDENTS (full table, 10 per slide, "-" when empty)
+     ===================================================== */
+  function renderPresidents(){
+    var host = $('#pres-body');
+    host.innerHTML = '';
+    var list = (window.PRESIDENTS || []).slice();
+    var slideCount = Math.max(1, Math.ceil(list.length / PRESIDENTS_PER_SLIDE));
+    var nodes = [];
+    function cell(tr, idx){
+      var n = el('td', 'n', String(idx + 1)); tr.appendChild(n);
+      var td = el('td'), p = list[idx];
+      if(p){
+        td.appendChild(link(p.name, p.url, 'plink' + (p.current ? ' green' : '')));
+        if(p.country) td.appendChild(el('span', 'home', ' (' + p.country + ')'));
+      } else {
+        td.appendChild(el('span', 'dash', '-'));
+      }
+      tr.appendChild(td);
+    }
+    for(var s = 0; s < slideCount; s++){
+      var base = s * PRESIDENTS_PER_SLIDE;
+      var wrap = el('div', 'tbl-wrap'), t = el('table', 't2');
+      t.innerHTML = '<thead><tr><th class="n">Succ no.</th><th>Presidents and their homeland country</th><th class="n">Succ no.</th><th>Name and their Homeland country</th></tr></thead>';
+      var tb = el('tbody');
+      for(var r = 0; r < 5; r++){
+        var tr = el('tr');
+        cell(tr, base + r);
+        cell(tr, base + 5 + r);
+        tb.appendChild(tr);
+      }
+      t.appendChild(tb); wrap.appendChild(t); nodes.push(wrap);
+    }
+    var holder = el('div'); host.appendChild(holder);
+    var slider = buildSlider(holder, nodes);
+    var ctrl = el('div', 'ctrl');
+    var legend = el('span', 'legend'); legend.appendChild(el('i')); legend.appendChild(document.createTextNode('Current President'));
+    ctrl.appendChild(legend); ctrl.appendChild(makePager(slider)); host.appendChild(ctrl);
+  }
+
+  /* =====================================================
+     MAP
+     ===================================================== */
+  var mapHost = $('#map'), box = $('#mapbox'), tip = $('#tip'), card = $('#pcard');
+  var zin = $('#zin'), zout = $('#zout');
+  var svg = null, W = 2000, H = 868, vb = { x: 0, y: 0, w: 2000, h: 868 };
+  var byKey = new Map();
+  var members = new Map();          // country id -> { path, name, entries: [] }
+  var resolvedParties = [];         // parties with resolved country + continent
+  var hoverPath = null;
+  var dots = [];
+
+  function indexCountries(){
+    Array.prototype.forEach.call(svg.querySelectorAll('path.c'), function(p){
+      [p.id, p.getAttribute('data-name'), p.getAttribute('data-long')].forEach(function(k){
+        if(k) byKey.set(norm(k), p);
+      });
+    });
+  }
+  function findCountry(name){
+    var k = norm(name);
+    var alias = (window.COUNTRY_ALIASES || {})[k];
+    return byKey.get(k) || (alias && byKey.get(norm(alias))) || null;
+  }
+
+  function resolveParties(){
+    resolvedParties = [];
+    (window.MEMBER_PARTIES || []).forEach(function(party){
+      var p = svg ? findCountry(party.country) : null;
+      if(svg && !p) console.warn('Member party: country not found on the map ->', party.country);
+      var id = p ? p.id : '';
+      var continent = party.continent || (window.CONTINENT_OVERRIDES || {})[id] || (p ? p.getAttribute('data-continent') : '') || '';
+      resolvedParties.push({
+        party: party, path: p, id: id,
+        country: p ? p.getAttribute('data-name') : party.country,
+        continent: continent
+      });
+    });
+  }
+
+  function markMembers(){
+    var hits = svg.querySelector('#hits');
+    if(!hits){
+      hits = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      hits.setAttribute('id', 'hits');
+      svg.appendChild(hits);
+    }
+    resolvedParties.forEach(function(r){
+      if(!r.path) return;
+      var m = members.get(r.id);
+      if(!m){
+        m = { path: r.path, name: r.country, entries: [] };
+        members.set(r.id, m);
+        r.path.classList.add('member');
+        var h = r.path.cloneNode(false);
+        h.removeAttribute('id'); h.removeAttribute('data-name'); h.removeAttribute('data-long'); h.removeAttribute('data-continent');
+        h.setAttribute('class', 'hit'); h.setAttribute('data-id', r.id);
+        hits.appendChild(h);
+        if(r.path.getAttribute('data-tiny')){
+          var dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          dot.setAttribute('cx', r.path.getAttribute('data-cx')); dot.setAttribute('cy', r.path.getAttribute('data-cy'));
+          dot.setAttribute('class', 'hit dot'); dot.setAttribute('data-id', r.id);
+          hits.appendChild(dot); dots.push(dot);
+        }
+      }
+      m.entries.push(r.party);
+    });
+  }
+
+  /* ----- view box (zoom + pan) ----- */
+  var raf = 0;
+  function clampVB(){
+    vb.w = Math.min(W, Math.max(W / MAX_ZOOM, vb.w));
+    vb.h = vb.w * H / W;
+    vb.x = Math.min(W - vb.w, Math.max(0, vb.x));
+    vb.y = Math.min(H - vb.h, Math.max(0, vb.y));
+  }
+  function applyVB(){
+    svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.w + ' ' + vb.h);
+    var z = W / vb.w;
+    zin.disabled = z >= MAX_ZOOM - 0.01;
+    zout.disabled = z <= 1.001;
+    svg.style.touchAction = z > 1.01 ? 'none' : 'pan-y';
+    var wpx = svg.getBoundingClientRect().width || 1000;
+    dots.forEach(function(d){ d.setAttribute('r', (6 * vb.w / wpx).toFixed(3)); });
+  }
+  function schedule(){ if(!raf) raf = requestAnimationFrame(function(){ raf = 0; applyVB(); }); }
+  function zoomAt(f, cx, cy){
+    hideCard(); hideTip();
+    var r = svg.getBoundingClientRect();
+    var fx = (cx - r.left) / r.width, fy = (cy - r.top) / r.height;
+    var px = vb.x + fx * vb.w, py = vb.y + fy * vb.h;
+    vb.w = vb.w / f; clampVB();
+    vb.x = px - fx * vb.w; vb.y = py - fy * vb.h; clampVB();
+    schedule();
+  }
+  function zoomCenter(f){
+    var r = svg.getBoundingClientRect();
+    zoomAt(f, r.left + r.width / 2, r.top + r.height / 2);
+  }
+
+  /* ----- tooltip + card ----- */
+  function hideTip(){ tip.hidden = true; if(hoverPath){ hoverPath.classList.remove('hover'); hoverPath = null; } }
+  function showTip(text, x, y){
+    tip.textContent = text; tip.hidden = false;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    var left = x + 14, top = y + 18;
+    if(left + w + 10 > window.innerWidth) left = x - w - 14;
+    if(top + h + 10 > window.innerHeight) top = y - h - 14;
+    tip.style.left = Math.max(6, left) + 'px'; tip.style.top = Math.max(6, top) + 'px';
+  }
+  function hideCard(){ card.hidden = true; }
+  function showCard(id, x, y){
+    var m = members.get(id); if(!m) return;
+    card.innerHTML = '';
+    var close = el('button', 'x', '\u00d7'); close.type = 'button'; close.setAttribute('aria-label', 'Close');
+    close.addEventListener('click', hideCard);
+    card.appendChild(close);
+    card.appendChild(el('h3', null, m.name));
+    m.entries.forEach(function(p){
+      var row = el('div', 'entry');
+      if(p.logo){
+        var img = el('img'); img.src = p.logo; img.alt = p.name + ' logo'; img.loading = 'lazy';
+        row.appendChild(img);
+      }
+      row.appendChild(link(p.name, p.url, 'plink'));
+      card.appendChild(row);
+    });
+    hideTip();
+    card.hidden = false;
+    var b = box.getBoundingClientRect();
+    var w = card.offsetWidth, h = card.offsetHeight;
+    var left = x - b.left + 14, top = y - b.top + 14;
+    if(left + w > b.width - 8) left = Math.max(8, x - b.left - w - 14);
+    if(top + h > b.height - 8) top = Math.max(8, b.height - h - 8);
+    card.style.left = left + 'px'; card.style.top = top + 'px';
+  }
+
+  /* ----- pointer handling ----- */
+  function countryAt(x, y){
+    var t = document.elementFromPoint(x, y);
+    if(!t) return null;
+    if(t.classList && t.classList.contains('hit')) return { id: t.getAttribute('data-id'), member: true };
+    if(t.classList && t.classList.contains('c')) return { id: t.id, member: members.has(t.id), path: t };
+    return null;
+  }
+  function hover(x, y){
+    var c = countryAt(x, y);
+    if(c && (c.member || window.TOOLTIP_ALL_COUNTRIES)){
+      var p = svg.getElementById ? svg.getElementById(c.id) : svg.querySelector('[id="' + c.id + '"]');
+      var name = p ? p.getAttribute('data-name') : c.id;
+      if(hoverPath && hoverPath !== p) hoverPath.classList.remove('hover');
+      if(p && c.member){ p.classList.add('hover'); hoverPath = p; }
+      showTip(name, x, y);
+    } else { hideTip(); }
+  }
+
+  function initMap(){
+    svg = mapHost.querySelector('svg');
+    var vbAttr = (svg.getAttribute('viewBox') || '0 0 2000 868').split(/\s+/).map(Number);
+    W = vbAttr[2]; H = vbAttr[3]; vb = { x: 0, y: 0, w: W, h: H };
+    svg.removeAttribute('width'); svg.removeAttribute('height');
+    indexCountries();
+    resolveParties();
+    markMembers();
+    applyVB(); window.__applyVB = applyVB;
+
+    var ptrs = new Map(), drag = null, pinch = null;
+
+    svg.addEventListener('pointerdown', function(e){
+      if(e.button > 0) return;
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      try{ svg.setPointerCapture(e.pointerId); }catch(_){}
+      if(ptrs.size === 1){
+        drag = { sx: e.clientX, sy: e.clientY, vx: vb.x, vy: vb.y, moved: false };
+      } else if(ptrs.size === 2){
+        drag = null;
+        var a = Array.from(ptrs.values());
+        pinch = { last: Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y) };
+      }
+    });
+    svg.addEventListener('pointermove', function(e){
+      if(ptrs.has(e.pointerId)) ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if(pinch && ptrs.size >= 2){
+        var a = Array.from(ptrs.values());
+        var d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y);
+        if(pinch.last > 0 && d > 0) zoomAt(d / pinch.last, (a[0].x + a[1].x) / 2, (a[0].y + a[1].y) / 2);
+        pinch.last = d;
+        return;
+      }
+      if(drag && ptrs.size === 1){
+        var dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
+        if(!drag.moved && Math.hypot(dx, dy) > 5){ drag.moved = true; hideCard(); hideTip(); svg.classList.add('dragging'); }
+        if(drag.moved){
+          var r = svg.getBoundingClientRect();
+          vb.x = drag.vx - dx * vb.w / r.width;
+          vb.y = drag.vy - dy * vb.h / r.height;
+          clampVB(); schedule();
+        }
+        return;
+      }
+      if(e.pointerType === 'mouse' && !e.buttons) hover(e.clientX, e.clientY);
+    });
+    function end(e){
+      var wasTap = drag && !drag.moved && e.type === 'pointerup';
+      ptrs.delete(e.pointerId);
+      try{ svg.releasePointerCapture(e.pointerId); }catch(_){}
+      if(ptrs.size < 2) pinch = null;
+      if(ptrs.size === 0){ drag = null; svg.classList.remove('dragging'); }
+      if(wasTap){
+        var c = countryAt(e.clientX, e.clientY);
+        if(c && c.member) showCard(c.id, e.clientX, e.clientY); else hideCard();
+      }
+    }
+    svg.addEventListener('pointerup', end);
+    svg.addEventListener('pointercancel', end);
+    svg.addEventListener('pointerleave', function(e){ if(e.pointerType === 'mouse') hideTip(); });
+    svg.addEventListener('wheel', function(e){
+      if(!(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault();
+      zoomAt(Math.exp(-e.deltaY * 0.0025), e.clientX, e.clientY);
+    }, { passive: false });
+    svg.addEventListener('dblclick', function(e){ zoomAt(2, e.clientX, e.clientY); });
+
+    zin.addEventListener('click', function(){ zoomCenter(1.8); });
+    zout.addEventListener('click', function(){ zoomCenter(1 / 1.8); });
+  }
+
+  /* =====================================================
+     MEMBER POLITICAL PARTIES (continent filter, 5 per slide)
+     ===================================================== */
+  var selectedContinent = '';
+  function renderParties(){
+    var host = $('#parties-body');
+    host.innerHTML = '';
+    if(!resolvedParties.length){
+      host.appendChild(el('p', 'empty', 'Currently there are no member political parties'));
+      return;
+    }
+    if(!selectedContinent){
+      selectedContinent = CONTINENTS.filter(function(c){ return resolvedParties.some(function(r){ return r.continent === c; }); })[0] || CONTINENTS[0];
+    }
+    var list = resolvedParties.filter(function(r){ return r.continent === selectedContinent; });
+    list.sort(function(a, b){ return a.country.localeCompare(b.country) || a.party.name.localeCompare(b.party.name); });
+
+    var holder = el('div'); host.appendChild(holder);
+    var slider;
+    if(list.length){
+      var pages = chunk(list, PARTIES_PER_SLIDE);
+      var nodes = pages.map(function(rows, p){
+        var wrap = el('div', 'tbl-wrap'), t = el('table');
+        t.innerHTML = '<thead><tr><th class="n">Sr no.</th><th>Political Parties</th><th class="c">Country</th></tr></thead>';
+        var tb = el('tbody');
+        rows.forEach(function(r, i){
+          var tr = el('tr');
+          tr.appendChild(el('td', 'n', String(p * PARTIES_PER_SLIDE + i + 1)));
+          var td = el('td'); td.appendChild(link(r.party.name, r.party.url, 'plink')); tr.appendChild(td);
+          tr.appendChild(el('td', 'c', r.country));
+          tb.appendChild(tr);
+        });
+        t.appendChild(tb); wrap.appendChild(t); return wrap;
+      });
+      slider = buildSlider(holder, nodes);
+    } else {
+      holder.appendChild(el('p', 'empty', 'Currently there are no member political parties in ' + selectedContinent));
+      slider = { count: 0, index: 0, go: function(){}, fit: function(){} };
+    }
+
+    var ctrl = el('div', 'ctrl');
+    ctrl.appendChild(makeDropdown());
+    ctrl.appendChild(makePager(slider));
+    host.appendChild(ctrl);
+  }
+
+  function makeDropdown(){
+    var dd = el('div', 'dd');
+    var btn = el('button', 'dd-btn'); btn.type = 'button';
+    btn.setAttribute('aria-haspopup', 'listbox'); btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<span></span>' + CHEV_DOWN;
+    btn.firstChild.textContent = selectedContinent;
+    var ul = el('ul', 'dd-list'); ul.setAttribute('role', 'listbox'); ul.hidden = true;
+    CONTINENTS.forEach(function(c){
+      var li = el('li', null, c); li.setAttribute('role', 'option');
+      li.setAttribute('aria-selected', c === selectedContinent ? 'true' : 'false');
+      li.addEventListener('click', function(){ selectedContinent = c; renderParties(); });
+      ul.appendChild(li);
+    });
+    function close(){ ul.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = ul.hidden;
+      document.dispatchEvent(new CustomEvent('closeDropdowns'));
+      ul.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('closeDropdowns', close);
+    document.addEventListener('click', close);
+    dd.appendChild(btn); dd.appendChild(ul);
+    return dd;
+  }
+
+  /* =====================================================
+     DRAWERS
+     ===================================================== */
+  Array.prototype.forEach.call(document.querySelectorAll('.dh'), function(b){
+    b.addEventListener('click', function(){
+      var open = b.getAttribute('aria-expanded') === 'true';
+      var panel = document.getElementById(b.getAttribute('aria-controls'));
+      b.setAttribute('aria-expanded', String(!open));
+      panel.hidden = open;
+      if(!open) refitAll();
+    });
+  });
+
+  document.addEventListener('pointerdown', function(e){
+    if(!card.hidden && !card.contains(e.target)) hideCard();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ hideCard(); hideTip(); document.dispatchEvent(new CustomEvent('closeDropdowns')); }
+  });
+
+  /* =====================================================
+     START
+     ===================================================== */
+  function renderAll(){ renderParties(); renderPresidents(); renderOrganizations(); }
+
+  mapHost.innerHTML = '<p class="maploading">Loading map\u2026</p>';
+  fetch('images/lmga-members-map.svg')
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+    .then(function(txt){ mapHost.innerHTML = txt; initMap(); })
+    .catch(function(err){
+      console.warn('Map could not be loaded:', err);
+      mapHost.innerHTML = '<img src="images/lmga-members-map.svg" alt="World map" style="width:100%;height:auto">';
+      resolveParties();
+    })
+    .then(renderAll);
+})();
+
+</script>
+
+<script>
+/* popup for pages still under development */
+(function(){
+  var modal=document.getElementById('modal'), ok=document.getElementById('modal-ok'), last=null;
+  function open(){ last=document.activeElement; modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); ok.focus(); }
+  function close(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); if(last&&last.focus) last.focus(); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-popup]'),function(el){ el.addEventListener('click',function(e){ e.preventDefault(); open(); }); });
+  ok.addEventListener('click',close);
+  modal.addEventListener('click',function(e){ if(e.target===modal) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&modal.classList.contains('open')) close(); });
+})();
+</script>
+</body>
+</html>
